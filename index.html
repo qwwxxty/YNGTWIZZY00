@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YNGTWIZZY00 — Music Video Editor</title>
+  <meta name="description" content="Rage, lyric and release edits for artists. Selected work by YNGTWIZZY00 — order your edit.">
+  <meta name="theme-color" content="#070707">
+  <meta property="og:title" content="YNGTWIZZY00 — Music Video Editor">
+  <meta property="og:description" content="I cut to the way it sounds.">
+  <meta property="og:image" content="assets/reel-poster.jpg">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preload" href="fonts/anton.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="#top">YNGTWIZZY00</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#services">Edits</a>
+      <a class="nav-cta" href="#contact">Order <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <video class="hero-video" id="hero-video" src="assets/reel.mp4" poster="assets/reel-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hud hud-top" aria-hidden="true">
+        <span><i class="rec"></i>REC</span>
+        <span>SHOWREEL ’26</span>
+        <span id="timecode">00:00:00:00</span>
+      </div>
+
+      <div class="hero-bottom">
+        <p class="kicker">Music video editor — rage / lyric / release edits</p>
+        <h1 id="hero-title" class="hero-name" aria-label="YNGTWIZZY00">
+          <span>YNGTWIZZY00</span>
+        </h1>
+        <div class="hero-row">
+          <p class="tagline">I cut to the way it sounds.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="#contact">Let’s make an edit <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#work">See work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Release teasers</span><b>✕</b><span>Lyric edits</span><b>✕</b><span>Rage edits</span><b>✕</b><span>Custom edits</span><b>✕</b><span>Music videos</span><b>✕</b>
+        <span>Release teasers</span><b>✕</b><span>Lyric edits</span><b>✕</b><span>Rage edits</span><b>✕</b><span>Custom edits</span><b>✕</b><span>Music videos</span><b>✕</b>
+      </div>
+    </div>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <span class="label">( 01 )</span>
+        <h2 id="work-title">Selected work</h2>
+        <span class="label" id="work-count"></span>
+      </div>
+      <div class="work-grid" id="work-grid"></div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="section-head">
+        <span class="label">( 02 )</span>
+        <h2 id="services-title">What I edit</h2>
+      </div>
+      <ol class="services">
+        <li>
+          <span class="label">01</span>
+          <h3>Release teasers</h3>
+          <p>Short hits for song drops and announcements. Built for TikTok, Reels and Shorts.</p>
+        </li>
+        <li>
+          <span class="label">02</span>
+          <h3>Lyric edits</h3>
+          <p>Animated lyrics and type that move with the track, word by word.</p>
+        </li>
+        <li>
+          <span class="label">03</span>
+          <h3>Custom edits</h3>
+          <p>Your footage, your track, your reference. I cut it to the beat.</p>
+        </li>
+        <li>
+          <span class="label">04</span>
+          <h3>Full music videos</h3>
+          <p>Full-length music video editing from your footage.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <span class="label">( 03 )</span>
+      <h2 id="contact-title" class="contact-title">Let’s make<br>an edit</h2>
+      <div class="contact-side">
+        <p class="contact-lead">Write me on Telegram or TikTok, or fill in the form. Send the track, a reference and your deadline — price depends on length and how much work the edit needs, I’ll answer with a quote.</p>
+        <div class="contact-links" id="contact-links" aria-label="Contact channels"></div>
+      </div>
+
+      <form class="brief" id="order-form" novalidate>
+        <div class="brief-head">
+          <span class="label">Or send a request here</span>
+        </div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field">
+          <label for="f-name">Name / artist</label>
+          <input id="f-name" name="name" type="text" required autocomplete="name" placeholder="How should I call you?">
+        </div>
+        <div class="field">
+          <label for="f-contact">Where to reply</label>
+          <input id="f-contact" name="contact" type="text" required placeholder="Telegram @username or email">
+        </div>
+        <div class="field">
+          <label for="f-type">Type of edit</label>
+          <select id="f-type" name="type">
+            <option>Release teaser</option>
+            <option>Lyric edit</option>
+            <option>Rage edit</option>
+            <option>Custom edit</option>
+            <option>Full music video</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-links">Track, footage &amp; references</label>
+          <textarea id="f-links" name="links" rows="3" placeholder="Links + what you like in the references"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-deadline">Deadline</label>
+          <input id="f-deadline" name="deadline" type="text" placeholder="Release date, if you have one">
+        </div>
+        <button class="btn btn-solid form-submit" type="submit">Send request <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="logo">YNGTWIZZY00</span>
+    <span class="label">© 2026 — all edits by me</span>
+    <a class="label" href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="player" id="player" aria-labelledby="player-title">
+    <div class="player-head">
+      <h2 id="player-title"></h2>
+      <button class="btn btn-ghost btn-small" id="close-player" type="button" autofocus>Close ✕</button>
+    </div>
+    <p id="player-warning" class="player-warning" hidden>⚠ Contains flashing imagery.</p>
+    <video id="edit-video" controls playsinline preload="none"></video>
+    <p id="player-error" class="player-warning" role="status" hidden>This video couldn’t load. Try reopening the edit.</p>
+  </dialog>
+</body>
+</html>
